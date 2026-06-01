@@ -1,2 +1,6 @@
-# LiveMusicDiscovery_LLM_VA
-SJSU CMPE 259 Final Project
+# Live Music Discovery Through a Hybrid LLM Approach
+*Kaushika Uppu*
+
+***Abstract —*** The landscape of music discovery and live event tracking is highly fragmented. If a user, for example, wanted to find a new artist based on their favorite artist or similar genres and then search for any upcoming live shows for them, they would have to switch across multiple platforms or websites. While large language models (LLMs) offer a natural, conversational way to consolidate these tasks, standard models have two weaknesses that may make them unreliable. The first is temporal staleness, as general LLMs are constrained by their training data cutoffs. Therefore, a static LLM may not be able to answer questions about the erratic nature of the live music industry. This temporal staticness could even lead to hallucinations. The second is semantic rigidness, specifically with traditional relational databases, where exact keyword matching can’t process a query with subjective descriptions, such as ‘dark and cinematic.’
+
+The virtual assistant that I created solves these issues. This robust discovery pipeline maintains an internal database of both artists and venues that also supports semantic exploration, while additionally having dynamic APIs for live event and web information. Therefore, this project allows users to discover and explore live music through a unified LLM pipeline that grounds answers in real data, reducing hallucinations and improving semantic data retrieval.
